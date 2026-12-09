@@ -1,0 +1,15 @@
+*.png
+*.tab
+*.pdf
+*.html
+*.grib
+*.nc
+*.egg-info
+*.log
+*.out
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.sh
+.DS_Store
