@@ -68,4 +68,4 @@ The modules produce .nc or .csv files containing data which are saved in data di
 
 ## Citation
 
-If you use this code in your research, please cite this git hub repository and the corresponding manuscript.
+If you use this code in your research, please cite this git hub repository with the corresponding doi 10.5281/zenodo.25083268 and the corresponding manuscript.
